@@ -17,10 +17,10 @@ The originating workflow prioritizes well-paid remote work, screens against roug
 - Private tracker destination and actual property names, options, column order and view rules.
 - Meaning of Applied Date and later stages, rejection categories, and who may make application decisions.
 - Authorized source accounts and specific relevant threads; saved jobs and saved posts may be separate surfaces.
-- Permissions for reading, editing records, preparing drafts and any narrowly scoped sending exception.
+- Permissions for reading, editing records and preparing drafts. Sending always stays with the candidate; no automated brief-delivery exception.
 - Time zone and desired schedule. Create or modify a schedule only when explicitly asked, through the platform's supported scheduler. Do not create a second schedule during migration.
 
-Run a first refresh with sending disabled. Confirm it reads an authorized source, independently finds official roles, edits the intended tracker without schema changes, preserves later stages, writes a tailored draft and reports unavailable sources honestly.
+Keep sending disabled for every refresh. Confirm the workflow reads an authorized source, independently finds official roles, edits the intended tracker without schema changes, preserves later stages, writes a tailored draft and reports unavailable sources honestly. "Ready to send" means the candidate will send the copy themselves.
 
 ## Cloud Migration
 

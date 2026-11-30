@@ -11,7 +11,7 @@ Turn verified opportunities and conversation changes into actions the candidate 
 
 Read the privately supplied career facts, preferences, outreach rules, tracker schema and current sending permissions. Use [private-setup.md](references/private-setup.md) when setting up a new deployment or information is missing. Do not infer qualifications from interest in an industry.
 
-Default to preparing drafts, not sending. A skill does not grant account access, create a schedule or authorize external messages. A separately authorized self-brief exception does not authorize employer outreach. Do not change permissions or publish private records.
+Prepare drafts only. The candidate alone sends all email, DMs, follow-ups, introduction requests and applications. This includes friends and existing contacts; there is no automated self-brief email exception. "Send now", "ready to send", "I want it sent" and "follow up" mean prepare copy for the candidate to send, not authority to transmit. Do not enter another person's chat composer, click Send, submit an application or delegate sending to a different agent/service. Approval of wording never grants sending authority. A skill does not grant account access or create a schedule. Do not change permissions or publish private records.
 
 ## Source And Verify
 
@@ -53,7 +53,7 @@ Use existing action views according to the user's rules:
 
 Report concise bullets under **Apply Today**, **Interview Push**, **Replies & Follow-ups**, and **Tracker Changes**. Separate new roles from existing ones, link exact actions, and state source coverage gaps alongside actionable findings. Do not call a partial audit a full refresh. No access-only or empty routine email. Escalate a repeated critical login blocker in chat when user intervention is necessary, while continuing public sourcing.
 
-Before any separately authorized self-brief send, check for an existing draft/sent item with the exact date, recipient and subject. Never infer delivery to a separate relay service. A draft is not sent; an attempted write is not a verified update.
+Return the brief in chat only. Do not automatically create Gmail briefs/drafts or deliver through another messaging service. Create an unsent email draft only when explicitly requested, checking for a duplicate first. The candidate sends it themselves. Never infer delivery to a separate relay service. A draft is not sent; an attempted write is not a verified update.
 
 ## Check The Result
 

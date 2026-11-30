@@ -27,8 +27,8 @@ flowchart TD
     G --> I
     H --> I
     I --> J[Lia chooses and sends outreach or applications]
-    I -. separately configured self-email permission .-> K[Gmail brief]
-    K -. user-managed relay .-> L[Instinct WhatsApp assistant]
+    J -. candidate may email their own brief .-> K[Gmail]
+    K -. optional user-managed relay .-> L[Instinct WhatsApp assistant]
 ```
 
 - **Research:** independently source roles, not just recycle saved posts. Prefer original postings from the last 72 hours among similarly strong matches.
@@ -64,7 +64,7 @@ I defined the search preferences, tracker structure, outreach voice, review deci
 
 This is a documented, AI-operated workflow, **not a standalone job-search application or hosted automation service**. Publishing it on GitHub does not connect accounts, schedule runs or grant permission to send messages. The daily workflow depends on authorized tools and available sessions. Private-source access has required troubleshooting; this project does not claim flawless unattended coverage, guaranteed delivery, or measured interview uplift.
 
-The Gmail brief and Instinct relay describe the private deployment design. They are not configured by this repository. Email is draft-only unless the user separately authorizes a narrowly defined self-brief exception. Employer outreach and applications always require specific authorization.
+Briefs are delivered in chat. The candidate alone sends all email, DMs, follow-ups, introduction requests and applications, including messages to friends. There is no automated Gmail brief exception. An unsent email draft can be prepared when explicitly requested, but "ready to send" and approval of wording never grant the agent sending authority. Gmail and an optional Instinct relay are user-managed steps, not configured or contacted by this repository.
 
 ## Try It
 
