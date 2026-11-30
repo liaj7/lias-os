@@ -1,5 +1,9 @@
 # Lia's OS
 
+## Portfolio Projects
+
+- [AI Job Search Assistant](projects/ai-job-search/README.md): a Notion-centered research and follow-up workflow, with a reusable Codex skill and a fictional demonstration. Private tracker and account data are not included.
+
 Personal life dashboard — a single-file React app with 5 boards: Brain Dump, Command Center, Content Hub, Learning Center, and Finance.
 
 ## Quick Start (Local)
@@ -155,3 +159,4 @@ README.md         ← This file
 | JSONB payload column | Schema stays stable as app evolves — no migrations needed for new fields |
 | Single HTML file | Zero build tooling, easy to deploy anywhere |
 | localForage + localStorage | Belt and suspenders: localStorage for instant React state, IndexedDB for robust offline cache |
+
